@@ -1,0 +1,9 @@
+[submodule "app/document"]
+	path = app/document
+	url = https://github.com/flourish-educa-dev/document/
+[submodule "app/iam"]
+	path = app/iam
+	url = https://github.com/flourish-educa-dev/iam
+[submodule "externals"]
+	path = externals
+	url = https://github.com/flourish-educa-dev/externals.git
